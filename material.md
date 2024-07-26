@@ -36,3 +36,16 @@ https://react-docgen.dev/
 https://react-styleguidist.js.org/docs/documenting/
 
 https://medium.com/@whoisryosuke/automating-react-documentation-using-react-docgen-%EF%B8%8F-3e1b2e2b0c0b
+
+Материалы для всех почитать до лекции:
+
+https://medium.com/@kunalznk/what-is-micro-frontend-75176334e329
+https://medium.com/@kunalznk/building-micro-frontends-with-react-7f5a21a99825
+https://medium.com/@kunalznk/micro-frontend-integration-410f16c1a71d
+https://dev.to/getjv/react-micro-frontends-with-vite-5442
+
+https://storybook.js.org/tutorials/visual-testing-handbook/react/en/vtdd/
+https://storybook.js.org/tutorials/visual-testing-handbook/react/en/workflow/
+
+https://yarnpkg.com/features/workspaces
+https://medium.com/tribalscale/using-yarn-workspaces-to-create-a-monorepo-33203152d0c6
