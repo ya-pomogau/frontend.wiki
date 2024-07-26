@@ -1,4 +1,11 @@
 Welcome to the frontend wiki!
+
+Бриф - https://narrow-mountain-bc1.notion.site/3-15-1880e7396a9c4bbda3d1f33103fd01af
+
+Дискорд - https://discord.gg/9RV95PUs
+
+Миро - https://miro.com/welcomeonboard/WlVvNWdlQU9kZ3NzN2lUbnRnZTZZZnRieEF3M3lHQ0kyT2VCeHdrVnkyMzBwZUVZTExsNHpIbnNvNUd4cmt0eXwzNDU4NzY0NTc4Njk0MTI2NzA1fDI=?share_link_id=497333209195
+
 Во фронтенд части проекта мы используем следующие технологии:
 - React 18.2
 - React Router 6
